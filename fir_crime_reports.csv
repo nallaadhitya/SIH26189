@@ -1,0 +1,201 @@
+fir_id,crime_type,incident_datetime,location,victim_id,suspect_id,status
+FIR00001,Vehicle Theft,2025-01-25 20:40:00,Secunderabad,P0076,P0141,Open
+FIR00002,Missing Person,2025-06-17 13:04:00,Secunderabad,P0192,P0159,Under Investigation
+FIR00003,Fraud,2025-05-28 11:42:00,Hyderabad,P0163,P0099,Court Pending
+FIR00004,Missing Person,2025-08-29 23:05:00,Hyderabad,P0015,P0115,Court Pending
+FIR00005,Cybercrime,2025-02-28 16:24:00,Secunderabad,P0056,P0114,Closed
+FIR00006,Theft,2026-07-05 09:09:00,Secunderabad,P0100,P0157,Court Pending
+FIR00007,Theft,2025-10-26 12:23:00,Nizamabad,P0070,P0143,Open
+FIR00008,Theft,2025-05-10 17:21:00,Nizamabad,P0011,P0030,Closed
+FIR00009,Fraud,2026-06-14 03:40:00,Karimnagar,P0158,P0013,Court Pending
+FIR00010,Cybercrime,2025-06-20 18:24:00,Secunderabad,P0119,P0172,Under Investigation
+FIR00011,Vehicle Theft,2026-03-19 01:47:00,Nizamabad,P0067,P0012,Court Pending
+FIR00012,Cybercrime,2025-05-20 14:42:00,Hyderabad,P0009,P0006,Closed
+FIR00013,Cybercrime,2025-01-22 11:28:00,Karimnagar,P0143,P0007,Court Pending
+FIR00014,Vehicle Theft,2026-04-07 09:27:00,Warangal,P0007,P0030,Open
+FIR00015,Theft,2025-01-29 05:33:00,Karimnagar,P0132,P0160,Open
+FIR00016,Theft,2025-11-29 16:32:00,Hyderabad,P0032,P0129,Open
+FIR00017,Vehicle Theft,2026-07-24 04:21:00,Secunderabad,P0012,P0091,Open
+FIR00018,Theft,2026-05-28 03:34:00,Warangal,P0096,P0049,Open
+FIR00019,Theft,2026-01-13 07:57:00,Karimnagar,P0158,P0172,Closed
+FIR00020,Fraud,2026-08-07 10:05:00,Nizamabad,P0155,P0012,Court Pending
+FIR00021,Theft,2025-10-06 16:15:00,Secunderabad,P0114,P0057,Closed
+FIR00022,Cybercrime,2025-07-28 10:16:00,Secunderabad,P0008,P0167,Court Pending
+FIR00023,Missing Person,2026-02-12 01:32:00,Karimnagar,P0027,P0198,Open
+FIR00024,Cybercrime,2025-03-24 06:32:00,Warangal,P0079,P0063,Under Investigation
+FIR00025,Missing Person,2025-07-24 00:12:00,Warangal,P0198,P0167,Under Investigation
+FIR00026,Cybercrime,2025-10-02 18:14:00,Nizamabad,P0177,P0024,Under Investigation
+FIR00027,Robbery,2025-03-29 19:20:00,Hyderabad,P0123,P0120,Court Pending
+FIR00028,Cybercrime,2025-03-27 10:35:00,Hyderabad,P0051,P0004,Court Pending
+FIR00029,Fraud,2026-07-05 04:59:00,Nizamabad,P0161,P0196,Closed
+FIR00030,Fraud,2026-07-02 04:50:00,Warangal,P0117,P0168,Closed
+FIR00031,Missing Person,2026-05-11 15:46:00,Nizamabad,P0152,P0132,Court Pending
+FIR00032,Vehicle Theft,2026-02-12 00:16:00,Karimnagar,P0023,P0091,Open
+FIR00033,Theft,2026-08-15 15:21:00,Secunderabad,P0024,P0153,Open
+FIR00034,Vehicle Theft,2026-02-10 07:53:00,Karimnagar,P0062,P0164,Open
+FIR00035,Cybercrime,2026-05-29 04:39:00,Karimnagar,P0041,P0042,Under Investigation
+FIR00036,Cybercrime,2025-01-07 19:38:00,Warangal,P0031,P0062,Closed
+FIR00037,Missing Person,2026-05-22 10:44:00,Secunderabad,P0107,P0102,Under Investigation
+FIR00038,Missing Person,2026-08-22 03:44:00,Hyderabad,P0003,P0038,Closed
+FIR00039,Cybercrime,2025-02-23 11:55:00,Warangal,P0111,P0186,Open
+FIR00040,Vehicle Theft,2026-04-17 11:42:00,Warangal,P0085,P0132,Open
+FIR00041,Fraud,2026-03-07 10:22:00,Karimnagar,P0020,P0143,Open
+FIR00042,Fraud,2025-08-10 14:21:00,Secunderabad,P0156,P0116,Under Investigation
+FIR00043,Cybercrime,2025-07-17 05:24:00,Karimnagar,P0165,P0036,Open
+FIR00044,Theft,2025-03-05 13:24:00,Karimnagar,P0005,P0200,Open
+FIR00045,Missing Person,2026-05-28 08:53:00,Secunderabad,P0144,P0057,Under Investigation
+FIR00046,Vehicle Theft,2025-06-29 17:24:00,Warangal,P0023,P0193,Open
+FIR00047,Theft,2026-01-13 02:58:00,Hyderabad,P0096,P0092,Open
+FIR00048,Fraud,2025-10-31 03:58:00,Warangal,P0094,P0005,Under Investigation
+FIR00049,Robbery,2025-09-29 16:52:00,Warangal,P0006,P0141,Court Pending
+FIR00050,Cybercrime,2025-11-26 01:24:00,Warangal,P0062,P0108,Closed
+FIR00051,Vehicle Theft,2025-02-22 18:24:00,Secunderabad,P0135,P0069,Open
+FIR00052,Fraud,2025-11-02 03:29:00,Warangal,P0190,P0146,Open
+FIR00053,Cybercrime,2026-08-11 22:20:00,Secunderabad,P0018,P0161,Under Investigation
+FIR00054,Fraud,2025-09-06 20:28:00,Secunderabad,P0041,P0194,Court Pending
+FIR00055,Fraud,2025-09-30 14:36:00,Hyderabad,P0046,P0023,Under Investigation
+FIR00056,Assault,2026-08-09 11:15:00,Karimnagar,P0079,P0003,Court Pending
+FIR00057,Robbery,2026-04-12 16:36:00,Secunderabad,P0131,P0081,Under Investigation
+FIR00058,Vehicle Theft,2025-10-09 10:03:00,Hyderabad,P0179,P0158,Under Investigation
+FIR00059,Fraud,2025-07-06 03:01:00,Karimnagar,P0007,P0191,Court Pending
+FIR00060,Assault,2026-03-15 21:31:00,Secunderabad,P0095,P0074,Court Pending
+FIR00061,Fraud,2025-05-16 15:34:00,Nizamabad,P0001,P0073,Closed
+FIR00062,Assault,2025-02-13 15:34:00,Karimnagar,P0070,P0158,Under Investigation
+FIR00063,Missing Person,2025-05-25 10:55:00,Karimnagar,P0064,P0110,Open
+FIR00064,Assault,2026-01-14 07:38:00,Warangal,P0030,P0127,Open
+FIR00065,Vehicle Theft,2025-02-02 14:32:00,Karimnagar,P0067,P0050,Court Pending
+FIR00066,Robbery,2025-10-23 22:37:00,Nizamabad,P0078,P0198,Closed
+FIR00067,Cybercrime,2025-01-15 10:46:00,Hyderabad,P0051,P0166,Under Investigation
+FIR00068,Cybercrime,2026-01-31 07:44:00,Warangal,P0005,P0160,Closed
+FIR00069,Vehicle Theft,2025-03-06 08:18:00,Hyderabad,P0117,P0085,Court Pending
+FIR00070,Assault,2025-06-22 13:22:00,Secunderabad,P0043,P0154,Court Pending
+FIR00071,Fraud,2026-03-12 01:38:00,Karimnagar,P0120,P0020,Court Pending
+FIR00072,Robbery,2025-01-14 15:43:00,Hyderabad,P0023,P0035,Closed
+FIR00073,Vehicle Theft,2025-06-18 06:02:00,Warangal,P0184,P0112,Open
+FIR00074,Robbery,2025-10-03 16:10:00,Hyderabad,P0155,P0095,Open
+FIR00075,Missing Person,2026-06-28 06:19:00,Hyderabad,P0132,P0131,Open
+FIR00076,Robbery,2026-05-27 14:14:00,Hyderabad,P0069,P0200,Closed
+FIR00077,Fraud,2025-10-17 16:05:00,Secunderabad,P0079,P0109,Under Investigation
+FIR00078,Cybercrime,2025-04-16 14:39:00,Warangal,P0161,P0083,Closed
+FIR00079,Robbery,2026-07-13 17:17:00,Secunderabad,P0199,P0070,Open
+FIR00080,Cybercrime,2025-07-19 16:59:00,Warangal,P0088,P0195,Court Pending
+FIR00081,Missing Person,2025-03-11 20:25:00,Karimnagar,P0084,P0095,Court Pending
+FIR00082,Cybercrime,2026-02-21 14:07:00,Nizamabad,P0105,P0094,Open
+FIR00083,Fraud,2025-03-03 18:27:00,Secunderabad,P0089,P0105,Under Investigation
+FIR00084,Theft,2026-03-23 16:22:00,Secunderabad,P0148,P0178,Court Pending
+FIR00085,Cybercrime,2025-06-07 15:08:00,Nizamabad,P0091,P0120,Under Investigation
+FIR00086,Robbery,2025-07-19 06:15:00,Nizamabad,P0035,P0030,Court Pending
+FIR00087,Missing Person,2025-02-08 07:58:00,Warangal,P0048,P0196,Open
+FIR00088,Fraud,2025-08-02 02:25:00,Warangal,P0073,P0188,Closed
+FIR00089,Fraud,2025-01-27 00:26:00,Hyderabad,P0093,P0083,Closed
+FIR00090,Fraud,2025-11-26 17:01:00,Hyderabad,P0145,P0014,Under Investigation
+FIR00091,Vehicle Theft,2025-02-12 07:46:00,Karimnagar,P0118,P0066,Open
+FIR00092,Robbery,2026-03-23 22:18:00,Nizamabad,P0135,P0128,Court Pending
+FIR00093,Missing Person,2025-07-10 09:07:00,Nizamabad,P0048,P0075,Under Investigation
+FIR00094,Assault,2025-10-17 21:41:00,Karimnagar,P0077,P0093,Open
+FIR00095,Fraud,2025-11-29 06:32:00,Warangal,P0040,P0101,Closed
+FIR00096,Cybercrime,2025-01-27 23:23:00,Hyderabad,P0034,P0125,Closed
+FIR00097,Fraud,2025-06-06 14:14:00,Hyderabad,P0139,P0048,Closed
+FIR00098,Vehicle Theft,2026-03-01 07:32:00,Warangal,P0016,P0106,Under Investigation
+FIR00099,Missing Person,2026-03-22 12:35:00,Nizamabad,P0107,P0128,Closed
+FIR00100,Vehicle Theft,2025-07-13 12:04:00,Hyderabad,P0147,P0092,Under Investigation
+FIR00101,Vehicle Theft,2026-05-24 01:18:00,Nizamabad,P0009,P0021,Court Pending
+FIR00102,Missing Person,2025-05-23 15:46:00,Karimnagar,P0029,P0084,Closed
+FIR00103,Assault,2025-04-20 04:07:00,Hyderabad,P0130,P0039,Closed
+FIR00104,Cybercrime,2026-04-17 11:35:00,Karimnagar,P0168,P0063,Closed
+FIR00105,Vehicle Theft,2025-01-18 14:33:00,Nizamabad,P0056,P0098,Closed
+FIR00106,Cybercrime,2025-12-28 09:23:00,Nizamabad,P0007,P0167,Court Pending
+FIR00107,Cybercrime,2025-08-07 12:59:00,Karimnagar,P0057,P0173,Under Investigation
+FIR00108,Fraud,2025-02-18 03:32:00,Nizamabad,P0036,P0008,Court Pending
+FIR00109,Fraud,2025-04-08 18:42:00,Secunderabad,P0023,P0060,Open
+FIR00110,Cybercrime,2025-11-29 23:05:00,Hyderabad,P0100,P0069,Court Pending
+FIR00111,Missing Person,2025-07-30 12:11:00,Nizamabad,P0095,P0103,Under Investigation
+FIR00112,Assault,2026-03-05 04:56:00,Warangal,P0156,P0119,Open
+FIR00113,Theft,2026-05-02 04:54:00,Warangal,P0127,P0024,Closed
+FIR00114,Cybercrime,2025-01-06 05:50:00,Karimnagar,P0080,P0022,Closed
+FIR00115,Assault,2025-03-30 10:02:00,Warangal,P0089,P0103,Closed
+FIR00116,Assault,2025-04-11 04:14:00,Nizamabad,P0164,P0062,Open
+FIR00117,Vehicle Theft,2026-04-14 13:59:00,Nizamabad,P0009,P0100,Under Investigation
+FIR00118,Assault,2025-07-25 21:25:00,Karimnagar,P0195,P0052,Open
+FIR00119,Cybercrime,2025-03-03 01:09:00,Hyderabad,P0060,P0020,Closed
+FIR00120,Missing Person,2025-04-28 14:44:00,Hyderabad,P0183,P0038,Closed
+FIR00121,Vehicle Theft,2025-04-03 04:42:00,Hyderabad,P0010,P0143,Closed
+FIR00122,Cybercrime,2025-02-12 11:28:00,Nizamabad,P0164,P0001,Open
+FIR00123,Vehicle Theft,2025-07-31 07:15:00,Warangal,P0126,P0185,Open
+FIR00124,Theft,2026-03-18 10:42:00,Karimnagar,P0129,P0129,Under Investigation
+FIR00125,Assault,2025-05-27 02:43:00,Secunderabad,P0065,P0004,Closed
+FIR00126,Vehicle Theft,2025-01-10 09:20:00,Nizamabad,P0073,P0119,Open
+FIR00127,Fraud,2026-02-15 11:50:00,Nizamabad,P0027,P0178,Open
+FIR00128,Robbery,2025-08-23 01:03:00,Karimnagar,P0159,P0030,Court Pending
+FIR00129,Robbery,2026-07-18 02:07:00,Warangal,P0067,P0017,Closed
+FIR00130,Assault,2025-09-13 09:15:00,Secunderabad,P0043,P0135,Closed
+FIR00131,Robbery,2025-05-09 17:50:00,Warangal,P0033,P0027,Open
+FIR00132,Robbery,2025-01-01 19:57:00,Secunderabad,P0134,P0169,Court Pending
+FIR00133,Cybercrime,2026-07-11 08:58:00,Warangal,P0026,P0151,Closed
+FIR00134,Cybercrime,2026-03-07 17:23:00,Hyderabad,P0110,P0176,Closed
+FIR00135,Theft,2026-01-15 20:08:00,Hyderabad,P0114,P0158,Closed
+FIR00136,Assault,2026-03-03 01:38:00,Secunderabad,P0171,P0190,Open
+FIR00137,Robbery,2025-10-24 11:20:00,Nizamabad,P0180,P0124,Open
+FIR00138,Cybercrime,2025-01-04 11:32:00,Hyderabad,P0024,P0193,Under Investigation
+FIR00139,Robbery,2025-01-03 20:18:00,Karimnagar,P0148,P0154,Under Investigation
+FIR00140,Robbery,2025-03-23 12:46:00,Karimnagar,P0180,P0108,Closed
+FIR00141,Fraud,2025-07-08 19:20:00,Warangal,P0052,P0175,Court Pending
+FIR00142,Missing Person,2026-04-01 03:46:00,Hyderabad,P0170,P0082,Closed
+FIR00143,Assault,2026-07-01 06:25:00,Nizamabad,P0182,P0093,Court Pending
+FIR00144,Cybercrime,2025-03-14 06:13:00,Warangal,P0077,P0189,Open
+FIR00145,Cybercrime,2026-01-02 13:49:00,Karimnagar,P0192,P0083,Under Investigation
+FIR00146,Fraud,2026-05-08 09:41:00,Warangal,P0082,P0073,Open
+FIR00147,Vehicle Theft,2026-07-21 17:10:00,Secunderabad,P0157,P0137,Court Pending
+FIR00148,Cybercrime,2026-02-01 00:16:00,Warangal,P0029,P0148,Court Pending
+FIR00149,Fraud,2025-02-01 20:43:00,Warangal,P0041,P0074,Under Investigation
+FIR00150,Assault,2025-06-15 06:23:00,Nizamabad,P0182,P0170,Open
+FIR00151,Theft,2025-07-08 03:08:00,Hyderabad,P0047,P0156,Closed
+FIR00152,Robbery,2025-04-14 08:07:00,Karimnagar,P0144,P0184,Open
+FIR00153,Theft,2025-03-17 11:03:00,Warangal,P0068,P0087,Court Pending
+FIR00154,Fraud,2025-09-18 11:08:00,Hyderabad,P0054,P0018,Open
+FIR00155,Robbery,2025-09-16 13:05:00,Karimnagar,P0172,P0083,Under Investigation
+FIR00156,Robbery,2025-09-24 16:50:00,Nizamabad,P0192,P0154,Open
+FIR00157,Assault,2026-07-22 03:42:00,Warangal,P0054,P0161,Open
+FIR00158,Robbery,2026-07-02 03:58:00,Hyderabad,P0011,P0061,Court Pending
+FIR00159,Robbery,2025-12-04 09:51:00,Warangal,P0001,P0064,Closed
+FIR00160,Fraud,2025-11-12 14:15:00,Secunderabad,P0117,P0107,Closed
+FIR00161,Fraud,2025-01-06 02:53:00,Hyderabad,P0175,P0053,Under Investigation
+FIR00162,Fraud,2025-04-26 19:06:00,Warangal,P0092,P0069,Under Investigation
+FIR00163,Robbery,2026-03-28 12:52:00,Secunderabad,P0072,P0070,Open
+FIR00164,Assault,2026-01-03 21:11:00,Warangal,P0006,P0196,Closed
+FIR00165,Fraud,2025-05-16 12:00:00,Warangal,P0092,P0025,Under Investigation
+FIR00166,Vehicle Theft,2026-03-02 06:15:00,Warangal,P0181,P0077,Closed
+FIR00167,Robbery,2025-01-05 13:08:00,Karimnagar,P0015,P0028,Court Pending
+FIR00168,Fraud,2025-03-27 05:34:00,Warangal,P0039,P0199,Under Investigation
+FIR00169,Vehicle Theft,2025-10-01 13:10:00,Karimnagar,P0052,P0184,Closed
+FIR00170,Assault,2026-02-04 09:04:00,Warangal,P0047,P0196,Closed
+FIR00171,Robbery,2025-01-25 03:50:00,Karimnagar,P0197,P0133,Closed
+FIR00172,Fraud,2026-08-06 12:17:00,Warangal,P0067,P0045,Court Pending
+FIR00173,Assault,2026-08-06 01:40:00,Secunderabad,P0040,P0012,Open
+FIR00174,Vehicle Theft,2026-07-11 22:12:00,Nizamabad,P0060,P0017,Under Investigation
+FIR00175,Vehicle Theft,2025-11-14 09:38:00,Nizamabad,P0059,P0104,Closed
+FIR00176,Fraud,2026-07-15 21:21:00,Hyderabad,P0061,P0049,Closed
+FIR00177,Vehicle Theft,2025-01-24 21:09:00,Warangal,P0178,P0166,Under Investigation
+FIR00178,Theft,2025-11-12 09:56:00,Hyderabad,P0029,P0053,Under Investigation
+FIR00179,Robbery,2025-07-24 13:13:00,Secunderabad,P0024,P0155,Court Pending
+FIR00180,Cybercrime,2026-05-25 01:27:00,Karimnagar,P0179,P0178,Open
+FIR00181,Missing Person,2025-03-09 04:10:00,Warangal,P0081,P0088,Closed
+FIR00182,Robbery,2025-02-18 17:14:00,Secunderabad,P0104,P0076,Under Investigation
+FIR00183,Theft,2025-03-06 14:37:00,Hyderabad,P0160,P0144,Open
+FIR00184,Cybercrime,2025-07-14 12:36:00,Warangal,P0053,P0179,Open
+FIR00185,Cybercrime,2026-03-21 22:34:00,Nizamabad,P0100,P0038,Open
+FIR00186,Vehicle Theft,2026-01-09 02:53:00,Secunderabad,P0070,P0119,Open
+FIR00187,Fraud,2025-08-10 02:28:00,Warangal,P0125,P0139,Closed
+FIR00188,Cybercrime,2025-02-13 17:59:00,Secunderabad,P0022,P0014,Open
+FIR00189,Robbery,2025-11-15 22:01:00,Warangal,P0144,P0153,Closed
+FIR00190,Missing Person,2025-08-02 21:02:00,Hyderabad,P0101,P0118,Under Investigation
+FIR00191,Vehicle Theft,2025-06-09 20:33:00,Warangal,P0170,P0004,Closed
+FIR00192,Missing Person,2025-04-11 22:03:00,Nizamabad,P0028,P0037,Open
+FIR00193,Vehicle Theft,2026-02-26 23:56:00,Secunderabad,P0200,P0042,Under Investigation
+FIR00194,Assault,2026-04-29 19:24:00,Hyderabad,P0101,P0122,Closed
+FIR00195,Theft,2025-12-08 21:11:00,Secunderabad,P0106,P0018,Closed
+FIR00196,Fraud,2026-02-19 13:42:00,Secunderabad,P0043,P0011,Under Investigation
+FIR00197,Assault,2025-04-17 02:02:00,Hyderabad,P0089,P0160,Closed
+FIR00198,Missing Person,2025-08-10 04:42:00,Karimnagar,P0018,P0055,Court Pending
+FIR00199,Vehicle Theft,2025-05-20 22:42:00,Warangal,P0067,P0145,Open
+FIR00200,Cybercrime,2026-08-21 09:23:00,Warangal,P0098,P0014,Under Investigation
